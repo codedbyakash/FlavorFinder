@@ -1,0 +1,86 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavorFinder - Discover Amazing Recipes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">
+                <i class="fas fa-utensils"></i>FlavorFinder
+            </h1>
+            <p class="tagline">Discover extraordinary recipes from around the world and bring global flavors to your kitchen</p>
+        </header>
+
+        <div class="search-section">
+            <div class="search-container">
+                <div class="search-wrapper">
+                    <input type="text" id="search-input" class="search-input" placeholder="Search for delicious meals, cuisines, or ingredients...">
+                    <button id="search-btn" class="search-btn">
+                        <i class="fas fa-search"></i> Find Recipes
+                    </button>
+                </div>
+                <div class="quick-search">
+                    <span class="quick-tag" data-search="chicken">🐔 Chicken</span>
+                    <span class="quick-tag" data-search="beef">🥩 Beef</span>
+                    <span class="quick-tag" data-search="vegetarian">🥗 Vegetarian</span>
+                    <span class="quick-tag" data-search="pasta">🍝 Pasta</span>
+                    <span class="quick-tag" data-search="dessert">🍰 Desserts</span>
+                    <span class="quick-tag" data-search="seafood">🦐 Seafood</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-bar">
+            <div class="stat-item">
+                <div class="stat-number" id="total-recipes">1000+</div>
+                <div class="stat-label">Recipes</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Cuisines</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="searches-today">0</div>
+                <div class="stat-label">Searches Today</div>
+            </div>
+        </div>
+
+        <div id="error-container" class="error-container hidden">
+            <div class="error-icon">
+                <i class="fas fa-search-minus"></i>
+            </div>
+            <h3>No recipes found</h3>
+            <p>Try searching for something else or use our quick search tags above!</p>
+        </div>
+
+        <div class="results-section">
+            <div id="result-heading"></div>
+            <div id="meals" class="meals-grid"></div>
+        </div>
+
+        <div id="meal-details" class="meal-details hidden">
+            <button id="back-btn" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Results
+            </button>
+            <div class="meal-details-content" id="meal-details-content"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
